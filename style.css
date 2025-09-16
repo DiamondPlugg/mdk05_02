@@ -1,0 +1,17 @@
+.kv1{
+    width: 100px;
+    height: 100px;
+    background-color: aliceblue;
+}
+
+.kv2{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+}
+
+.kv3{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+}
