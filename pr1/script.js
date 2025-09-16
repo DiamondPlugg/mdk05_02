@@ -33,3 +33,4 @@ function rez() {
     }
 }
 
+console.log('njfb');
